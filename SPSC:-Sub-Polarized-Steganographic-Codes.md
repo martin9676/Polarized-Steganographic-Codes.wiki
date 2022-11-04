@@ -11,7 +11,7 @@ SPSC is a steganographic coding scheme that is designed with polar codes and suc
 |cover|[in]|The array of cover, storage as int32, must be a 1\*N row vector|
 |costs|[in]|The modification costs of cover, storage as single, must be a 1\*N of row vector|
 |message|[in]|The array of message, storage as uint8, must be a 1*M of row vector|
-|list_size|[in]|Optional, the list size of the encoder, the default value is 8|
+|list_size|[in]|Optional, the list size of the encoder, the default value is 1|
 |verbose|[in]|Optional, whether to display the steganographic coding information in detail or not, default is false|
 |distortion|[out]|The total embedding distortion|
 |stego|[out]|The array of stego, storage as int32|
